@@ -1,43 +1,531 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NightScape - Solar Lights Installation</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>NightScape | Premium Solar Lighting Installations</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header class="hero">
-        <h1>Transform Your Yard with NightScape Solar Lights</h1>
-        <p>Enhance your outdoor space with stunning, eco-friendly lighting.</p>
-    </header>
-    
-    <section class="gallery">
-        <h2>See the Difference</h2>
-        <div class="image-grid">
-            <img src="images/solar_light_1.jpg" alt="Beautiful solar-lit yard">
-            <img src="images/solar_light_2.jpg" alt="Pathway with solar lights">
-            <img src="images/solar_light_3.jpg" alt="Driveway illuminated with solar lights">
-            <img src="images/solar_light_4.jpg" alt="Outdoor patio lighting">
+
+    <!-- ========== NAV ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#home" class="nav-logo">
+                <span class="logo-icon">&#9788;</span>
+                NightScape
+            </a>
+            <ul class="nav-links">
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#features">Why Solar</a></li>
+                <li><a href="#process">How It Works</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <ul class="nav-mobile" id="nav-mobile">
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#features">Why Solar</a></li>
+            <li><a href="#process">How It Works</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Get a Quote</a></li>
+        </ul>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+        <canvas id="starfield"></canvas>
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">Premium Outdoor Solar Lighting</p>
+            <h1 class="hero-title">
+                Let Your Yard<br>
+                <em>Shine All Night</em>
+            </h1>
+            <p class="hero-sub">
+                We design and install elegant, eco-friendly solar lighting systems that transform your outdoor space — no wiring, no electricity bills, just breathtaking results.
+            </p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary">Get a Free Quote</a>
+                <a href="#gallery" class="btn btn-ghost">See Our Work</a>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow"></div>
         </div>
     </section>
-    
-    <section class="about">
-        <h2>Why Choose NightScape Solar Lighting?</h2>
-        <p>Solar lights provide an elegant, energy-efficient solution to illuminate your yard. No wiring, no high electricity bills – just beautiful lighting powered by the sun.</p>
+
+    <!-- ========== STATS ========== -->
+    <section class="stats">
+        <div class="stats-inner">
+            <div class="stat-item" data-animate>
+                <span class="stat-number" data-target="350">0</span><span class="stat-suffix">+</span>
+                <p class="stat-label">Yards Transformed</p>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item" data-animate>
+                <span class="stat-number" data-target="4800">0</span><span class="stat-suffix">+</span>
+                <p class="stat-label">Lights Installed</p>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item" data-animate>
+                <span class="stat-number" data-target="98">0</span><span class="stat-suffix">%</span>
+                <p class="stat-label">Customer Satisfaction</p>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item" data-animate>
+                <span class="stat-number" data-target="5">0</span><span class="stat-suffix">yr</span>
+                <p class="stat-label">In Business</p>
+            </div>
+        </div>
     </section>
-    
-    <section class="contact">
-        <h2>Contact Us for Installation</h2>
-        <p>Interested in upgrading your yard? Contact us to schedule a setup!</p>
-        <p><strong>Phone:</strong> (Your Number Here)</p>
-        <p><strong>Email:</strong> (Your Email Here)</p>
-        <p><strong>Location:</strong> Serving [City/Neighborhoods You Plan to Visit]</p>
+
+    <!-- ========== GALLERY ========== -->
+    <section class="gallery" id="gallery">
+        <div class="section-header" data-animate>
+            <p class="section-eyebrow">Portfolio</p>
+            <h2 class="section-title">See the Transformation</h2>
+            <p class="section-sub">Every yard is a canvas. Here's what we've created for our clients.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item gallery-item--large" data-animate>
+                <img src="images/solar_light_1.jpg" alt="Solar-lit backyard at dusk">
+                <div class="gallery-overlay">
+                    <p>Backyard Ambiance</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-animate>
+                <img src="images/solar_light_2.jpg" alt="Pathway lined with solar lights">
+                <div class="gallery-overlay">
+                    <p>Pathway Lighting</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-animate>
+                <img src="images/solar_light_3.jpg" alt="Driveway illuminated with solar lights">
+                <div class="gallery-overlay">
+                    <p>Driveway Glow</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-animate>
+                <img src="images/solar_light_4.jpg" alt="Outdoor patio lighting setup">
+                <div class="gallery-overlay">
+                    <p>Patio Setting</p>
+                </div>
+            </div>
+            <div class="gallery-item gallery-item--wide" data-animate>
+                <div class="gallery-placeholder gallery-placeholder--quote">
+                    <blockquote>"Our yard looks like a five-star resort now. Absolutely stunning."</blockquote>
+                    <cite>— Maria T., Satisfied Customer</cite>
+                </div>
+            </div>
+        </div>
     </section>
-    
-    <footer>
-        <p>&copy; 2025 NightScape | Solar Lights Outdoor Installations</p>
+
+    <!-- ========== FEATURES ========== -->
+    <section class="features" id="features">
+        <div class="section-header" data-animate>
+            <p class="section-eyebrow">Why Solar</p>
+            <h2 class="section-title">The Smarter Way to Light Up</h2>
+            <p class="section-sub">Solar lighting isn't just beautiful — it's a better choice for your wallet and the planet.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card" data-animate>
+                <div class="feature-icon">&#9728;</div>
+                <h3>Powered by the Sun</h3>
+                <p>Our lights charge all day and glow all night — completely free energy, forever. No electricity costs, ever.</p>
+            </div>
+            <div class="feature-card" data-animate>
+                <div class="feature-icon">&#9889;</div>
+                <h3>Zero Wiring Required</h3>
+                <p>No trenching, no electrician fees, no permits. We install a full lighting system in a single afternoon.</p>
+            </div>
+            <div class="feature-card" data-animate>
+                <div class="feature-icon">&#127787;</div>
+                <h3>Built for All Weather</h3>
+                <p>IP65-rated fixtures that handle rain, snow, heat, and everything in between without missing a beat.</p>
+            </div>
+            <div class="feature-card" data-animate>
+                <div class="feature-icon">&#127807;</div>
+                <h3>Eco-Friendly Choice</h3>
+                <p>Reduce your carbon footprint without sacrificing beauty. Solar lighting is the sustainable upgrade your yard deserves.</p>
+            </div>
+            <div class="feature-card" data-animate>
+                <div class="feature-icon">&#128274;</div>
+                <h3>Enhanced Security</h3>
+                <p>A well-lit yard deters intruders and gives you peace of mind every night without adding to your electric bill.</p>
+            </div>
+            <div class="feature-card" data-animate>
+                <div class="feature-icon">&#10024;</div>
+                <h3>Curb Appeal Boost</h3>
+                <p>Professionally installed outdoor lighting increases your home's perceived value and makes it the envy of the block.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== HOW IT WORKS ========== -->
+    <section class="process" id="process">
+        <div class="process-inner">
+            <div class="section-header" data-animate>
+                <p class="section-eyebrow">The Process</p>
+                <h2 class="section-title">From Consultation to Glow</h2>
+                <p class="section-sub">Getting your dream outdoor lighting is easier than you think.</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step" data-animate>
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Free Consultation</h3>
+                        <p>We visit your property, listen to your vision, and walk you through style options, placement, and pricing — no pressure, no cost.</p>
+                    </div>
+                </div>
+                <div class="process-connector" data-animate></div>
+                <div class="process-step" data-animate>
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Custom Design</h3>
+                        <p>We create a lighting layout tailored to your yard's unique shape, focal points, and your personal aesthetic preferences.</p>
+                    </div>
+                </div>
+                <div class="process-connector" data-animate></div>
+                <div class="process-step" data-animate>
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Professional Installation</h3>
+                        <p>Our team installs everything cleanly and efficiently — usually in just a few hours. You come home to a glowing yard.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-header" data-animate>
+            <p class="section-eyebrow">Reviews</p>
+            <h2 class="section-title">What Our Clients Say</h2>
+        </div>
+        <div class="testimonial-track-wrapper">
+            <div class="testimonial-track" id="testimonial-track">
+                <div class="testimonial-card">
+                    <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="testimonial-text">"I never knew my yard could look this good after dark. NightScape completely changed how we use our outdoor space. We're out there every evening now."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JR</div>
+                        <div>
+                            <strong>James R.</strong>
+                            <span>Homeowner, Tampa FL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="testimonial-text">"Professional, fast, and the results are stunning. They installed everything in one afternoon and by nightfall our driveway looked like a luxury hotel entrance."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SC</div>
+                        <div>
+                            <strong>Sandra C.</strong>
+                            <span>Homeowner, Orlando FL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="testimonial-text">"Best investment we made in our home this year. Our neighbors constantly ask who did the lighting. Couldn't be happier with how it turned out."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MT</div>
+                        <div>
+                            <strong>Maria T.</strong>
+                            <span>Homeowner, St. Petersburg FL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="testimonial-text">"They were incredibly knowledgeable and helped me pick the perfect lighting style for my garden. The pathway lights especially look magical at night."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">DK</div>
+                        <div>
+                            <strong>David K.</strong>
+                            <span>Homeowner, Clearwater FL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="testimonial-controls">
+            <button class="t-btn" id="t-prev" aria-label="Previous">&#8592;</button>
+            <div class="t-dots" id="t-dots"></div>
+            <button class="t-btn" id="t-next" aria-label="Next">&#8594;</button>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact" id="contact">
+        <div class="contact-inner">
+            <div class="contact-info" data-animate>
+                <p class="section-eyebrow">Get In Touch</p>
+                <h2 class="section-title">Ready to Transform Your Yard?</h2>
+                <p>We'd love to hear about your space. Reach out for a free, no-obligation consultation and quote.</p>
+                <ul class="contact-details">
+                    <li>
+                        <span class="contact-icon">&#128222;</span>
+                        <span>(Your Number Here)</span>
+                    </li>
+                    <li>
+                        <span class="contact-icon">&#9993;</span>
+                        <span>(Your Email Here)</span>
+                    </li>
+                    <li>
+                        <span class="contact-icon">&#128205;</span>
+                        <span>Serving [City / Neighborhoods]</span>
+                    </li>
+                    <li>
+                        <span class="contact-icon">&#128337;</span>
+                        <span>Mon – Sat: 8am – 7pm</span>
+                    </li>
+                </ul>
+            </div>
+            <form class="contact-form" data-animate id="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="Jane Smith" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="service">What are you looking for?</label>
+                    <select id="service" name="service">
+                        <option value="">Select a service...</option>
+                        <option value="pathway">Pathway Lighting</option>
+                        <option value="driveway">Driveway Lighting</option>
+                        <option value="garden">Garden & Landscape</option>
+                        <option value="patio">Patio & Deck Lighting</option>
+                        <option value="full">Full Yard Package</option>
+                        <option value="other">Other / Not Sure</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Tell Us About Your Yard</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Size, style ideas, any specific areas you'd like lit up..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Send My Request &#8594;</button>
+                <p class="form-note">We respond within 24 hours. No spam, ever.</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <a href="#home" class="nav-logo">
+                    <span class="logo-icon">&#9788;</span>
+                    NightScape
+                </a>
+                <p>Premium solar lighting installations that transform your outdoor space into something unforgettable.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#features">Why Solar</a></li>
+                    <li><a href="#process">How It Works</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-tagline">
+                <h4>Our Promise</h4>
+                <p>We don't just install lights — we craft atmospheres. Every project gets our full attention, from first consultation to final glow.</p>
+                <div class="footer-badges">
+                    <span class="badge">&#9989; Licensed &amp; Insured</span>
+                    <span class="badge">&#9989; Satisfaction Guaranteed</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 NightScape | Solar Lights Outdoor Installations. All rights reserved.</p>
+        </div>
     </footer>
+
+    <script>
+    // ── Starfield Canvas ──────────────────────────────────────────────────────
+    (function () {
+        const canvas = document.getElementById('starfield');
+        const ctx = canvas.getContext('2d');
+        let stars = [];
+        const NUM_STARS = 180;
+
+        function resize() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+
+        function initStars() {
+            stars = [];
+            for (let i = 0; i < NUM_STARS; i++) {
+                stars.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    r: Math.random() * 1.4 + 0.3,
+                    alpha: Math.random(),
+                    speed: Math.random() * 0.008 + 0.002,
+                    dir: Math.random() > 0.5 ? 1 : -1
+                });
+            }
+        }
+
+        function drawStars() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            stars.forEach(s => {
+                s.alpha += s.speed * s.dir;
+                if (s.alpha >= 1 || s.alpha <= 0) s.dir *= -1;
+                ctx.beginPath();
+                ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255, 220, 140, ${s.alpha})`;
+                ctx.fill();
+            });
+            requestAnimationFrame(drawStars);
+        }
+
+        window.addEventListener('resize', () => { resize(); initStars(); });
+        resize();
+        initStars();
+        drawStars();
+    })();
+
+    // ── Navbar scroll effect ──────────────────────────────────────────────────
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+        navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // ── Hamburger menu ────────────────────────────────────────────────────────
+    const hamburger = document.getElementById('hamburger');
+    const navMobile = document.getElementById('nav-mobile');
+    hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('open');
+        navMobile.classList.toggle('open');
+    });
+    navMobile.querySelectorAll('a').forEach(a => {
+        a.addEventListener('click', () => {
+            hamburger.classList.remove('open');
+            navMobile.classList.remove('open');
+        });
+    });
+
+    // ── Smooth scroll ─────────────────────────────────────────────────────────
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', e => {
+            const target = document.querySelector(anchor.getAttribute('href'));
+            if (target) {
+                e.preventDefault();
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+
+    // ── Scroll-triggered animations ───────────────────────────────────────────
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('[data-animate]').forEach(el => observer.observe(el));
+
+    // ── Animated stat counters ────────────────────────────────────────────────
+    const statObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const numberEl = entry.target.querySelector('.stat-number');
+                if (!numberEl || numberEl.dataset.counted) return;
+                numberEl.dataset.counted = 'true';
+                const target = parseInt(numberEl.dataset.target);
+                const duration = 1800;
+                const start = performance.now();
+                function update(now) {
+                    const elapsed = now - start;
+                    const progress = Math.min(elapsed / duration, 1);
+                    const eased = 1 - Math.pow(1 - progress, 3);
+                    numberEl.textContent = Math.floor(eased * target).toLocaleString();
+                    if (progress < 1) requestAnimationFrame(update);
+                }
+                requestAnimationFrame(update);
+                statObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.5 });
+    document.querySelectorAll('.stat-item').forEach(el => statObserver.observe(el));
+
+    // ── Testimonial slider ────────────────────────────────────────────────────
+    (function () {
+        const track = document.getElementById('testimonial-track');
+        const cards = track.querySelectorAll('.testimonial-card');
+        const dotsContainer = document.getElementById('t-dots');
+        let current = 0;
+        let autoTimer;
+
+        // Create dots
+        cards.forEach((_, i) => {
+            const dot = document.createElement('button');
+            dot.className = 't-dot' + (i === 0 ? ' active' : '');
+            dot.addEventListener('click', () => goTo(i));
+            dotsContainer.appendChild(dot);
+        });
+
+        function getVisibleCount() {
+            return window.innerWidth >= 900 ? 2 : 1;
+        }
+
+        function goTo(index) {
+            const visible = getVisibleCount();
+            const max = cards.length - visible;
+            current = Math.max(0, Math.min(index, max));
+            const cardWidth = cards[0].offsetWidth + 32; // gap
+            track.style.transform = `translateX(-${current * cardWidth}px)`;
+            dotsContainer.querySelectorAll('.t-dot').forEach((d, i) => {
+                d.classList.toggle('active', i === current);
+            });
+            resetTimer();
+        }
+
+        function resetTimer() {
+            clearInterval(autoTimer);
+            autoTimer = setInterval(() => goTo(current + 1 < cards.length - getVisibleCount() + 1 ? current + 1 : 0), 5000);
+        }
+
+        document.getElementById('t-prev').addEventListener('click', () => goTo(current - 1));
+        document.getElementById('t-next').addEventListener('click', () => goTo(current + 1));
+        window.addEventListener('resize', () => goTo(current));
+        resetTimer();
+    })();
+
+    // ── Contact form ──────────────────────────────────────────────────────────
+    document.getElementById('contact-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const btn = this.querySelector('button[type="submit"]');
+        btn.textContent = '✓ Message Sent! We\'ll be in touch soon.';
+        btn.style.background = 'linear-gradient(135deg, #2ecc71, #27ae60)';
+        btn.disabled = true;
+    });
+    </script>
 </body>
 </html>
